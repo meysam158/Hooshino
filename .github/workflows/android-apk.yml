@@ -6,8 +6,8 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'android/**'
-      - '.github/workflows/android-apk.yml'
+      = 'android/**'
+      = '.github/workflows/android-apk.yml'
 
 jobs:
   build:
