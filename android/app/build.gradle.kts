@@ -1,9 +1,9 @@
 plugins {
-    alias(libs.plugins.android.application) apply false
-    alias(libs.plugins.kotlin.android) apply false
-    alias(libs.plugins.kotlin.compose) apply false
-    alias(libs.plugins.kotlin.serialization) apply false
-    alias(libs.plugins.ksp) apply false
+    alias(libs.plugins.android.application)
+    alias(libs.plugins.kotlin.android)
+    alias(libs.plugins.kotlin.compose)
+    alias(libs.plugins.kotlin.serialization)
+    alias(libs.plugins.ksp)
 }
 
 android {
@@ -22,7 +22,6 @@ android {
             useSupportLibrary = true
         }
 
-        // Configurable AI Lab backend endpoint (no private API keys in APK)
         val aiLabUrl = project.findProperty("AI_LAB_BASE_URL") as String?
             ?: "http://10.0.2.2:3000"
         buildConfigField("String", "AI_LAB_BASE_URL", "\"$aiLabUrl\"")
