@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="forest_green">#263F2C</color>
+    <color name="primary_green">#27B53D</color>
+    <color name="light_green">#D8F5A9</color>
+    <color name="warm_cream">#FFF2DB</color>
+    <color name="reward_gold">#FFB52E</color>
+    <color name="buddy_purple">#8156C7</color>
+</resources>

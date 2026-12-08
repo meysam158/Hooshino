@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ای‌آی بادی</string>
+    <string name="app_tagline">با دوست هوشمندت، هوش مصنوعی رو یاد بگیر!</string>
+    <string name="notification_channel_id">ai_buddy_reminders</string>
+    <string name="notification_channel_name">یادآورهای یادگیری ای‌آی بادی</string>
+    <string name="notification_channel_desc">یادآوری روزانه، هشدار حفظ زنجیره و چالش‌های هفتگی</string>
+</resources>

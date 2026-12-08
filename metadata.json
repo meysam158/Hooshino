@@ -1,0 +1,6 @@
+{
+  "name": "AI Buddy (ای‌آی بادی) — Native Android Project",
+  "description": "Complete native Kotlin & Jetpack Compose gamified Persian AI learning Android application with 10 worlds, 100+ interactive lessons, Buddy 3D mascot, leagues, AI Lab, and downloadable source archive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
